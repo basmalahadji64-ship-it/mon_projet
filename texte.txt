@@ -1,1 +1,9 @@
-Git et GitHub
+Objectif du TP :
+
+L’objectif de ce travail pratique est de se familiariser avec les outils Git et GitHub en utilisant la plateforme Google Colab. Il vise à comprendre les principes du contrôle de version et son importance dans la gestion des projets informatiques.
+
+Ce TP permet également d’apprendre à créer un répertoire, à initialiser un dépôt Git et à configurer l’identité de l’utilisateur.
+
+Il permet aussi de créer des fichiers, de suivre les modifications et d’enregistrer les différentes versions à l’aide des commandes Git, notamment git add et git commit.
+
+Enfin, ce travail pratique vise à comprendre le principe de liaison entre un dépôt local et un dépôt distant sur GitHub.
